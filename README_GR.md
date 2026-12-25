@@ -53,10 +53,9 @@
 ### Στατιστικά GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnastasiadisXaris&show_icons=true&theme=tokyonight&hide_border=true" alt="Στατιστικά GitHub"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnastasiadisXaris&layout=compact&theme=tokyonight&hide_border=true" alt="Κύριες γλώσσες"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnastasiadisXaris&theme=tokyonight" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AnastasiadisXaris&theme=tokyonight" alt="Top languages"/>
 </p>
-
 ---
 
 <p align="center"><em>Η προσβασιμότητα δεν είναι προνόμιο. Είναι καθημερινότητα με αξιοπρέπεια.</em></p>
