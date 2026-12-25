@@ -41,16 +41,38 @@ I teach informatics in secondary education and train adults in digital skills, A
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-### Featured projects
-
-- 🌐 **[Portfolio website](https://github.com/AnastasiadisXaris/Anastasiadis_X)** — my personal portfolio: teaching, digital marketing and projects, in Greek and English. Live at [anastasiadis-portofolio.vercel.app](https://anastasiadis-portofolio.vercel.app)
-- 🤖 **[MLOps & AI Lab](https://github.com/AnastasiadisXaris/mlops-and-ai-lab)** — personal ecosystem for MLOps, AI engineering, LLM applications, DevOps and SaaS architecture; a knowledge base and portfolio lab
-
-### Currently
-
-- 🏫 Teaching informatics as a substitute teacher in secondary education (Piraeus, Greece)
-- ♿ Building the ΑμεΑ Friendly Digital Ambassador activity: associations first, then businesses — accessibility, local participation and family respite
-- 📊 Researching data science and marketing analytics for my PhD
+Projects
+🌐 Portfolio & Web
+Anastasiadis_X — main portfolio website (HTML) · live at anastasiadis-portofolio.vercel.app
+portfolio-website — portfolio website (HTML)
+my-portfolio — portfolio website (HTML)
+my-portfolio-react_made- — React portfolio (JavaScript)
+AnastasidisXaris.github.io — GitHub Pages site (HTML)
+♿ Accessibility
+AmeaFriendly — accessibility platform for people with disabilities (TypeScript)
+🤖 MLOps & AI Engineering
+mlops-and-ai-lab — personal MLOps & AI engineering lab: LLM applications, model training & serving, Kubernetes, CI/CD (Python)
+MLOps_AI_Engineering_Lab — MLOps & AI engineering lab for training, deployment and monitoring (Python)
+mlops-ai-lab — MLOps/AI lab (HTML)
+customer-churn-mlops — end-to-end MLOps project for customer churn prediction with MLflow, Docker and monitoring (Python)
+mlops-pipeline-template — reusable MLOps pipeline template with MLflow, DVC, Docker and CI/CD (Python)
+mlops-zoomcamp-2025 — MLOps Zoomcamp work (Python)
+mlops-zoomcamp-homework — MLOps Zoomcamp homework (Jupyter Notebook)
+📊 Data Science, NLP & Marketing Analytics
+data-science-portfolio — data science projects: EDA, machine learning, NLP and dashboards (Python)
+ai-marketing-analytics — AI-powered marketing analytics: customer segmentation, churn prediction, campaign analysis (HTML)
+-ai-marketing-analytics — marketing analytics variant (HTML)
+textlab-app — AI-powered text analysis with sentiment, keywords & visualization (Python)
+textlab_app_new — text analysis app, new version (Python)
+sentiment-analysis-app — NLP sentiment analysis app with ML pipeline (Python)
+ai-chatbot-nicegui — AI chatbot with NiceGUI
+python-data-analysis — data analysis notebooks (Jupyter Notebook)
+sales-eda-dashboard — interactive dashboard for exploratory sales data analysis (Python)
+awesome-machine-learning — machine learning resources (Python)
+Currently
+🏫 Teaching informatics as a substitute teacher in secondary education (Piraeus, Greece)
+♿ Building the ΑμεΑ Friendly Digital Ambassador activity: associations first, then businesses — accessibility, local participation and family respite
+📊 Researching data science and marketing analytics for my PhD
 
 ### GitHub stats
 
