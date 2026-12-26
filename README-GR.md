@@ -43,36 +43,36 @@
 
 ### Έργα
 
+**🎓 Εκπαίδευση & Μάθηση**
+- [AI_Educational_Material_Generator](https://github.com/AnastasiadisXaris/AI_Educational_Material_Generator) — γεννήτρια εκπαιδευτικού υλικού με AI (Python)
+- [Python-Roadmap](https://github.com/AnastasiadisXaris/Python-Roadmap) — διαδραστικός οδηγός εκμάθησης Python, από τα βασικά έως το Machine Learning (CSS)
+- [Python_learnign_platform](https://github.com/AnastasiadisXaris/Python_learnign_platform) — πλατφόρμα εκμάθησης Python (HTML)
+- [css_roadmap](https://github.com/AnastasiadisXaris/css_roadmap) — οδηγός εκμάθησης CSS (HTML)
+
 **🌐 Portfolio & Web**
-- [Anastasiadis_X](https://github.com/AnastasiadisXaris/Anastasiadis_X) — κύριος ιστότοπος portfolio (HTML) · ζωντανά στο [anastasiadis-portofolio.vercel.app](https://anastasiadis-portofolio.vercel.app)
-- [portfolio-website](https://github.com/AnastasiadisXaris/portfolio-website) — ιστότοπος portfolio (HTML)
-- [my-portfolio](https://github.com/AnastasiadisXaris/my-portfolio) — ιστότοπος portfolio (HTML)
-- [my-portfolio-react_made-](https://github.com/AnastasiadisXaris/my-portfolio-react_made-) — portfolio σε React (JavaScript)
-- [AnastasidisXaris.github.io](https://github.com/AnastasiadisXaris/AnastasidisXaris.github.io) — ιστότοπος GitHub Pages (HTML)
+- [Anastasiadis_X](https://github.com/AnastasiadisXaris/Anastasiadis_X) — κύριο portfolio: Python, AI, Data Science, Marketing (HTML) · ζωντανά στο [anastasiadis-portofolio.vercel.app](https://anastasiadis-portofolio.vercel.app)
+- [My-blog](https://github.com/AnastasiadisXaris/My-blog) — προσωπικό blog (HTML)
+- [my-portfolio-react_made-](https://github.com/AnastasiadisXaris/my-portfolio-react_made-) — portfolio σε React, αρχειοθετημένο (JavaScript)
+- [test](https://github.com/AnastasiadisXaris/test) — πειράματα (HTML)
 
-**♿ Προσβασιμότητα**
-- [AmeaFriendly](https://github.com/AnastasiadisXaris/AmeaFriendly) — πλατφόρμα προσβασιμότητας για άτομα με αναπηρία (TypeScript)
+**🤖 MLOps, AI & Chatbots**
+- [mlops-and-ai-lab](https://github.com/AnastasiadisXaris/mlops-and-ai-lab) — προσωπικό οικοσύστημα για MLOps, AI Engineering, DevOps, Έρευνα και SaaS Architecture (Python)
+- [jenkins-gitpod-demo](https://github.com/AnastasiadisXaris/jenkins-gitpod-demo) — demo CI με Jenkins/Gitpod (Dockerfile)
+- [chatbot](https://github.com/AnastasiadisXaris/chatbot) — πειράματα chatbot (Python)
+- [ai-chatbot-nicegui](https://github.com/AnastasiadisXaris/ai-chatbot-nicegui) — AI chatbot φτιαγμένο με NiceGUI
 
-**🤖 MLOps & AI Engineering**
-- [mlops-and-ai-lab](https://github.com/AnastasiadisXaris/mlops-and-ai-lab) — προσωπικό εργαστήριο MLOps & AI engineering: εφαρμογές LLM, εκπαίδευση & σερβίρισμα μοντέλων, Kubernetes, CI/CD (Python)
-- [MLOps_AI_Engineering_Lab](https://github.com/AnastasiadisXaris/MLOps_AI_Engineering_Lab) — εργαστήριο MLOps & AI Engineering για εκπαίδευση, ανάπτυξη και παρακολούθηση μοντέλων (Python)
-- [mlops-ai-lab](https://github.com/AnastasiadisXaris/mlops-ai-lab) — εργαστήριο MLOps/AI (HTML)
-- [customer-churn-mlops](https://github.com/AnastasiadisXaris/customer-churn-mlops) — ολοκληρωμένο έργο MLOps για πρόβλεψη αποχώρησης πελατών με MLflow, Docker και monitoring (Python)
-- [mlops-pipeline-template](https://github.com/AnastasiadisXaris/mlops-pipeline-template) — επαναχρησιμοποιήσιμο template MLOps pipeline με MLflow, DVC, Docker και CI/CD (Python)
-- [mlops-zoomcamp-2025](https://github.com/AnastasiadisXaris/mlops-zoomcamp-2025) — εργασίες MLOps Zoomcamp (Python)
-- [mlops-zoomcamp-homework](https://github.com/AnastasiadisXaris/mlops-zoomcamp-homework) — homework MLOps Zoomcamp (Jupyter Notebook)
-
-**📊 Data Science, NLP & Marketing Analytics**
-- [data-science-portfolio](https://github.com/AnastasiadisXaris/data-science-portfolio) — έργα data science: EDA, machine learning, NLP και dashboards (Python)
-- [ai-marketing-analytics](https://github.com/AnastasiadisXaris/ai-marketing-analytics) — πλατφόρμα marketing analytics με AI: τμηματοποίηση πελατών, πρόβλεψη churn, ανάλυση καμπανιών (HTML)
-- [-ai-marketing-analytics](https://github.com/AnastasiadisXaris/-ai-marketing-analytics) — παραλλαγή marketing analytics (HTML)
-- [textlab-app](https://github.com/AnastasiadisXaris/textlab-app) — ανάλυση κειμένου με AI: συναίσθημα, λέξεις-κλειδιά & οπτικοποίηση (Python)
-- [textlab_app_new](https://github.com/AnastasiadisXaris/textlab_app_new) — εφαρμογή ανάλυσης κειμένου, νέα έκδοση (Python)
-- [sentiment-analysis-app](https://github.com/AnastasiadisXaris/sentiment-analysis-app) — εφαρμογή ανάλυσης συναισθήματος NLP με ML pipeline (Python)
-- [ai-chatbot-nicegui](https://github.com/AnastasiadisXaris/ai-chatbot-nicegui) — AI chatbot με NiceGUI
-- [python-data-analysis](https://github.com/AnastasiadisXaris/python-data-analysis) — notebooks ανάλυσης δεδομένων (Jupyter Notebook)
+**📊 Marketing, Data & NLP**
+- [marketing-insight-hub](https://github.com/AnastasiadisXaris/marketing-insight-hub) — κέντρο marketing insights (TypeScript)
+- [marketing.dashboard](https://github.com/AnastasiadisXaris/marketing.dashboard) — dashboard marketing (Python)
 - [sales-eda-dashboard](https://github.com/AnastasiadisXaris/sales-eda-dashboard) — διαδραστικό dashboard για διερευνητική ανάλυση δεδομένων πωλήσεων (Python)
-- [awesome-machine-learning](https://github.com/AnastasiadisXaris/awesome-machine-learning) — πόροι machine learning (Python)
+- [sentiment_app](https://github.com/AnastasiadisXaris/sentiment_app) — διαδραστική εφαρμογή ανάλυσης συναισθήματος (Python)
+- [textlab_app](https://github.com/AnastasiadisXaris/textlab_app) — εφαρμογή ανάλυσης κειμένου με AI (Python)
+- [text_lab_app](https://github.com/AnastasiadisXaris/text_lab_app) — εφαρμογή ανάλυσης κειμένου, παλαιότερη έκδοση (Python)
+- [textlab_app_new](https://github.com/AnastasiadisXaris/textlab_app_new) — ανάλυση κειμένου με συναίσθημα, λέξεις-κλειδιά & οπτικοποίηση (Python)
+
+**🛠️ Μικρές Εφαρμογές**
+- [password-generator-gradio](https://github.com/AnastasiadisXaris/password-generator-gradio) — γεννήτρια κωδικών με Gradio (Python)
+- [weather_app](https://github.com/AnastasiadisXaris/weather_app) — εφαρμογή καιρού (Python)
 
 ### Αυτή την περίοδο
 
