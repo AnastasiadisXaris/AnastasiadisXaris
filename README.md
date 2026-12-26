@@ -45,36 +45,36 @@ I teach informatics in secondary education and train adults in digital skills, A
 
 ### Projects
 
+**🎓 Education & Learning**
+- [AI_Educational_Material_Generator](https://github.com/AnastasiadisXaris/AI_Educational_Material_Generator) — AI generator of educational material (Python)
+- [Python-Roadmap](https://github.com/AnastasiadisXaris/Python-Roadmap) — interactive Python learning guide, from basics to Machine Learning (CSS)
+- [Python_learnign_platform](https://github.com/AnastasiadisXaris/Python_learnign_platform) — Python learning platform (HTML)
+- [css_roadmap](https://github.com/AnastasiadisXaris/css_roadmap) — CSS learning roadmap (HTML)
+
 **🌐 Portfolio & Web**
-- [Anastasiadis_X](https://github.com/AnastasiadisXaris/Anastasiadis_X) — main portfolio website (HTML) · live at [anastasiadis-portofolio.vercel.app](https://anastasiadis-portofolio.vercel.app)
-- [portfolio-website](https://github.com/AnastasiadisXaris/portfolio-website) — portfolio website (HTML)
-- [my-portfolio](https://github.com/AnastasiadisXaris/my-portfolio) — portfolio website (HTML)
-- [my-portfolio-react_made-](https://github.com/AnastasiadisXaris/my-portfolio-react_made-) — React portfolio (JavaScript)
-- [AnastasidisXaris.github.io](https://github.com/AnastasiadisXaris/AnastasidisXaris.github.io) — GitHub Pages site (HTML)
+- [Anastasiadis_X](https://github.com/AnastasiadisXaris/Anastasiadis_X) — main portfolio: Python, AI, Data Science, Marketing (HTML) · live at [anastasiadis-portofolio.vercel.app](https://anastasiadis-portofolio.vercel.app)
+- [My-blog](https://github.com/AnastasiadisXaris/My-blog) — personal blog (HTML)
+- [my-portfolio-react_made-](https://github.com/AnastasiadisXaris/my-portfolio-react_made-) — React portfolio, archived (JavaScript)
+- [test](https://github.com/AnastasiadisXaris/test) — experiments (HTML)
 
-**♿ Accessibility**
-- [AmeaFriendly](https://github.com/AnastasiadisXaris/AmeaFriendly) — accessibility platform for people with disabilities (TypeScript)
+**🤖 MLOps, AI & Chatbots**
+- [mlops-and-ai-lab](https://github.com/AnastasiadisXaris/mlops-and-ai-lab) — personal ecosystem for MLOps, AI Engineering, DevOps, Research and SaaS Architecture (Python)
+- [jenkins-gitpod-demo](https://github.com/AnastasiadisXaris/jenkins-gitpod-demo) — Jenkins/Gitpod CI demo (Dockerfile)
+- [chatbot](https://github.com/AnastasiadisXaris/chatbot) — chatbot experiments (Python)
+- [ai-chatbot-nicegui](https://github.com/AnastasiadisXaris/ai-chatbot-nicegui) — AI chatbot built with NiceGUI
 
-**🤖 MLOps & AI Engineering**
-- [mlops-and-ai-lab](https://github.com/AnastasiadisXaris/mlops-and-ai-lab) — personal MLOps & AI engineering lab: LLM applications, model training & serving, Kubernetes, CI/CD (Python)
-- [MLOps_AI_Engineering_Lab](https://github.com/AnastasiadisXaris/MLOps_AI_Engineering_Lab) — MLOps & AI engineering lab for training, deployment and monitoring (Python)
-- [mlops-ai-lab](https://github.com/AnastasiadisXaris/mlops-ai-lab) — MLOps/AI lab (HTML)
-- [customer-churn-mlops](https://github.com/AnastasiadisXaris/customer-churn-mlops) — end-to-end MLOps project for customer churn prediction with MLflow, Docker and monitoring (Python)
-- [mlops-pipeline-template](https://github.com/AnastasiadisXaris/mlops-pipeline-template) — reusable MLOps pipeline template with MLflow, DVC, Docker and CI/CD (Python)
-- [mlops-zoomcamp-2025](https://github.com/AnastasiadisXaris/mlops-zoomcamp-2025) — MLOps Zoomcamp work (Python)
-- [mlops-zoomcamp-homework](https://github.com/AnastasiadisXaris/mlops-zoomcamp-homework) — MLOps Zoomcamp homework (Jupyter Notebook)
-
-**📊 Data Science, NLP & Marketing Analytics**
-- [data-science-portfolio](https://github.com/AnastasiadisXaris/data-science-portfolio) — data science projects: EDA, machine learning, NLP and dashboards (Python)
-- [ai-marketing-analytics](https://github.com/AnastasiadisXaris/ai-marketing-analytics) — AI-powered marketing analytics: customer segmentation, churn prediction, campaign analysis (HTML)
-- [-ai-marketing-analytics](https://github.com/AnastasiadisXaris/-ai-marketing-analytics) — marketing analytics variant (HTML)
-- [textlab-app](https://github.com/AnastasiadisXaris/textlab-app) — AI-powered text analysis with sentiment, keywords & visualization (Python)
-- [textlab_app_new](https://github.com/AnastasiadisXaris/textlab_app_new) — text analysis app, new version (Python)
-- [sentiment-analysis-app](https://github.com/AnastasiadisXaris/sentiment-analysis-app) — NLP sentiment analysis app with ML pipeline (Python)
-- [ai-chatbot-nicegui](https://github.com/AnastasiadisXaris/ai-chatbot-nicegui) — AI chatbot with NiceGUI
-- [python-data-analysis](https://github.com/AnastasiadisXaris/python-data-analysis) — data analysis notebooks (Jupyter Notebook)
+**📊 Marketing, Data & NLP**
+- [marketing-insight-hub](https://github.com/AnastasiadisXaris/marketing-insight-hub) — marketing insights hub (TypeScript)
+- [marketing.dashboard](https://github.com/AnastasiadisXaris/marketing.dashboard) — marketing dashboard (Python)
 - [sales-eda-dashboard](https://github.com/AnastasiadisXaris/sales-eda-dashboard) — interactive dashboard for exploratory sales data analysis (Python)
-- [awesome-machine-learning](https://github.com/AnastasiadisXaris/awesome-machine-learning) — machine learning resources (Python)
+- [sentiment_app](https://github.com/AnastasiadisXaris/sentiment_app) — interactive sentiment analysis app (Python)
+- [textlab_app](https://github.com/AnastasiadisXaris/textlab_app) — AI-powered text analysis app (Python)
+- [text_lab_app](https://github.com/AnastasiadisXaris/text_lab_app) — text analysis app, earlier version (Python)
+- [textlab_app_new](https://github.com/AnastasiadisXaris/textlab_app_new) — text analysis with sentiment, keywords & visualization (Python)
+
+**🛠️ Small Apps**
+- [password-generator-gradio](https://github.com/AnastasiadisXaris/password-generator-gradio) — password generator with Gradio (Python)
+- [weather_app](https://github.com/AnastasiadisXaris/weather_app) — weather app (Python)
 
 ### Currently
 
