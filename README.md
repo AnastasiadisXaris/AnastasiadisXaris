@@ -1,4 +1,4 @@
-<p align="right"><a href="README_GR.md">🇬🇷 Ελληνικά</a></p>
+<p align="right"><a href="README-GR.md">🇬🇷 Ελληνικά</a></p>
 
 <h1 align="center">Hi, I'm Theocharis Anastasiadis 👋</h1>
 
